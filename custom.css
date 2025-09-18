@@ -1,0 +1,37 @@
+/* mi hoja de estilos */
+
+/* imperio: rojo */
+.imperio {
+  background-color: red;
+}
+
+/* rebeldes: azul */
+.rebeldes {
+  background-color: blue;
+}
+
+/* vader mas grande */
+#darthvader {
+  font-size: 22px;
+}
+
+/* luke italica */
+#luke {
+  font-style: italic;
+}
+
+/* soldados borde rayas y letras separadas */
+.soldados {
+  border: 2px dashed black;
+  letter-spacing: 2px;
+}
+
+/* apoyo centrado */
+.apoyo {
+  text-align: center;
+}
+
+/* naves en mayusculas */
+.naves {
+  text-transform: uppercase;
+}
